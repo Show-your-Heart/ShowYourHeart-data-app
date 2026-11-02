@@ -21,7 +21,7 @@ const Answer = (answer) =>{
 
     async function fetchMethodSection() {
         try{
-            if (answer.answer.str_value.startsWith("[")) {
+            if (answer.answer.str_value && answer.answer.str_value.startsWith("[")) {
                 const arr = answer.answer.str_value.replace('["', '').replace('"]', '').split('","');
                 if (answer.answer.str_list && answer.answer.str_list.startsWith("[")) {
                     const ent = answer.answer.str_list.replace('["', '').replace('"]', '').split('","');
@@ -78,11 +78,11 @@ const Answer = (answer) =>{
              <div>
 
                {(() => {
-                if (answer.answer.str_value.toLowerCase()=="true") {
+                if (answer.answer.str_value && answer.answer.str_value.toLowerCase()=="true") {
                     return (
                     <p>&#9989;</p>
                     )
-                } else if (answer.answer.str_value.toLowerCase()=="false") {
+                } else if (answer.answer.str_value && answer.answer.str_value.toLowerCase()=="false") {
                   return (
                      <p>&#10060;</p>
                   )
