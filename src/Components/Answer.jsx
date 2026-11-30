@@ -134,9 +134,9 @@ const Answer = (answer) =>{
                     </table>
 
 
-                     <AnswerGenderTwo values={answer.answer.str_value} columns={answer.answer.str_gender}
-                        prev_values={answer.answer.prev_str_value} prev_columns={answer.answer.prev_str_gender}
-                      />
+                     {/*<AnswerGenderTwo values={answer.answer.str_value} columns={answer.answer.str_gender}*/}
+                     {/*   prev_values={answer.answer.prev_str_value} prev_columns={answer.answer.prev_str_gender}*/}
+                     {/* />*/}
                      </>
                      )
                     }
